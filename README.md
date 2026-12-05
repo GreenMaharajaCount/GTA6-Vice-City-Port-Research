@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=FF4FA3&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=VICE+CITY+WINDOWS+RESEARCH%3BPC+GRAPHICS+AND+PERFORMANCE%3BINPUT+AND+RUNTIME" width="100%" alt="Vice City Windows research: PC graphics, performance, input and runtime" /></p>
-<p align="center"><a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=4A1038" height="48" alt="Download GTA 6 PC Port" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=35205F" height="48" alt="Password · 123" /></a></p>
+<p align="center"><a href="https://gitapp.best/app/gta-6-port"><img src="https://img.shields.io/badge/Download-PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=4A1038" height="48" alt="Download GTA 6 PC Port" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=35205F" height="48" alt="Password · 123" /></a></p>
 
 GTA 6 Vice City PC Port is an unofficial project for readers interested in the technical concepts behind a GTA VI Windows desktop port. It is research-oriented, not a guarantee of a playable game.
 
@@ -63,7 +63,7 @@ This is a general project environment, not official game requirements.
 
 ## Package
 
-1. Open the [download page](https://gitapp.click/app/gta-6-port).
+1. Open the [download page](https://gitapp.best/app/gta-6-port).
 2. Download the available archive and extract it, entering the password when prompted.
 3. Review the included documentation and follow the instructions for the specific build.
 
@@ -81,4 +81,4 @@ Downloading the package does not guarantee that GTA VI is playable on Windows.
 
 **Does it support controllers?** Controller compatibility is a research topic; actual support depends on the specific build.
 
-<p align="center"><a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=4A1038" height="48" alt="Download GTA 6 PC Port" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=35205F" height="48" alt="Password · 123" /></a></p>
+<p align="center"><a href="https://gitapp.best/app/gta-6-port"><img src="https://img.shields.io/badge/Download-PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=4A1038" height="48" alt="Download GTA 6 PC Port" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=35205F" height="48" alt="Password · 123" /></a></p>
